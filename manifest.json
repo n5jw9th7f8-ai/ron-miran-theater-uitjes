@@ -1,9 +1,1 @@
-{
-  "name": "Ron & Miran - Theater & Uitjes",
-  "short_name": "Theater & Uitjes",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#080608",
-  "theme_color": "#160706",
-  "icons": [{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}]
-}
+{"name":"Ron & Miran - Theater & Uitjes","short_name":"Theater & Uitjes","start_url":"/","display":"standalone","background_color":"#080608","theme_color":"#160706","icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]}
