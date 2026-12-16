@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-label="Ron en Miran Theater en Uitjes">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#020718"/><stop offset=".48" stop-color="#100a18"/><stop offset=".72" stop-color="#43131c"/><stop offset="1" stop-color="#080611"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff5b4"/><stop offset=".28" stop-color="#eab84d"/><stop offset=".58" stop-color="#8f4a12"/><stop offset=".82" stop-color="#ffe28a"/><stop offset="1" stop-color="#a55b16"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff5140"/><stop offset=".22" stop-color="#a40d12"/><stop offset=".72" stop-color="#61050d"/><stop offset="1" stop-color="#25050a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff2b0" stop-opacity=".85"/><stop offset="1" stop-color="#ffb02c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="curtain" x2="1" y2="0"><stop stop-color="#21030b"/><stop offset=".25" stop-color="#9b101c"/><stop offset=".5" stop-color="#470610"/><stop offset=".8" stop-color="#a5141d"/><stop offset="1" stop-color="#22040c"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
+ <pattern id="stars" width="95" height="75" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#fff1ba" opacity=".8"/><circle cx="58" cy="44" r="1" fill="#fff" opacity=".55"/><path d="M80 9l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#e8b44d" opacity=".5"/></pattern>
+</defs>
+<rect width="720" height="1080" fill="url(#bg)"/><rect width="720" height="1080" fill="url(#stars)" opacity=".55"/>
+<!-- theater curtains -->
+<path d="M0 0H82Q45 180 78 360Q45 540 82 720Q44 900 78 1080H0Z" fill="url(#curtain)"/><path d="M720 0H638Q675 180 642 360Q675 540 638 720Q676 900 642 1080H720Z" fill="url(#curtain)"/>
+<path d="M14 0Q52 190 22 370T22 740T22 1080M706 0Q668 190 698 370T698 740T698 1080" fill="none" stroke="#f4b84e" stroke-width="5" opacity=".6"/>
+<!-- top scenes -->
+<g>
+ <path d="M80 0H310L286 104H90Z" fill="#10152e" opacity=".9"/>
+ <path d="M410 0H640L630 112H430Z" fill="#071c3b" opacity=".9"/>
+ <g fill="#ffb637" opacity=".7"><rect x="110" y="12" width="7" height="70"/><rect x="135" y="22" width="8" height="58"/><rect x="164" y="4" width="8" height="76"/><rect x="192" y="18" width="7" height="62"/><rect x="220" y="8" width="7" height="72"/></g>
+ <g fill="#fff0a1"><circle cx="510" cy="28" r="39" opacity=".16"/><circle cx="510" cy="28" r="25" opacity=".65"/></g>
+ <path d="M475 88q25-52 50 0q25-35 45 0" fill="none" stroke="#0a101c" stroke-width="11"/>
+ <g transform="translate(82 42)"><text x="0" y="0" fill="#fff" font-family="Georgia" font-size="29" font-style="italic">CATS</text><path d="M8 16q17-28 33 0" stroke="#f8c64d" stroke-width="4" fill="none"/></g>
+ <g transform="translate(530 75)" fill="#fff"><text font-family="Georgia" font-size="19" text-anchor="middle">DANCING</text><text y="22" font-family="Georgia" font-size="19" text-anchor="middle">WITH WOLVES</text></g>
+ <text x="600" y="155" fill="#ff39b6" font-family="Georgia" font-size="25" font-style="italic" text-anchor="middle">DOE MAAR</text>
+ <path d="M80 125L640 125" stroke="#c38a36" stroke-width="2" opacity=".5"/>
+</g>
+<!-- marquee -->
+<ellipse cx="360" cy="240" rx="280" ry="152" fill="#ffad2e" opacity=".22" filter="url(#shadow)"/>
+<path d="M96 148Q360 74 624 148L640 302Q360 385 80 302Z" fill="#190807" stroke="url(#gold)" stroke-width="14"/>
+<path d="M112 158Q360 96 608 158L620 290Q360 355 100 290Z" fill="#08060a" stroke="#9e5a1b" stroke-width="5"/>
+<path d="M122 164Q360 111 598 164" fill="none" stroke="#ffdc79" stroke-width="3"/>
+<g fill="#fff1ad"><circle cx="125" cy="174" r="5"/><circle cx="165" cy="155" r="5"/><circle cx="210" cy="141" r="5"/><circle cx="260" cy="132" r="5"/><circle cx="310" cy="128" r="5"/><circle cx="360" cy="127" r="5"/><circle cx="410" cy="128" r="5"/><circle cx="460" cy="132" r="5"/><circle cx="510" cy="141" r="5"/><circle cx="555" cy="155" r="5"/><circle cx="595" cy="174" r="5"/></g>
+<g fill="#dcae4d" stroke="#fff0aa" stroke-width="2"><path d="M331 82l-32-37 12-29 37 25 12 35z"/><path d="M389 82l32-37-12-29-37 25-12 35z"/></g>
+<text x="360" y="190" text-anchor="middle" fill="#ffdc84" font-family="Georgia" font-size="31" font-style="italic">Ron &amp; Miran</text>
+<text x="360" y="255" text-anchor="middle" fill="#ffe5a0" font-family="Georgia" font-size="58" font-style="italic" font-weight="bold">Theater &amp; Uitjes</text>
+<text x="360" y="292" text-anchor="middle" fill="#fff0c8" font-family="Georgia" font-size="17">Musicals • Concerten • Voorstellingen • Uitjes</text>
+<path d="M265 316H455" stroke="#d7a747" stroke-width="2"/><text x="360" y="340" text-anchor="middle" fill="#f3c45d" font-size="25">★ ★ ★</text>
+<!-- four buttons -->
+<g font-family="Georgia" font-weight="bold" text-anchor="middle">
+ <g><rect x="30" y="365" width="315" height="126" rx="48" fill="#ffb52e" opacity=".22" filter="url(#shadow)"/><rect x="30" y="365" width="315" height="126" rx="48" fill="url(#red)" stroke="url(#gold)" stroke-width="8"/><rect x="42" y="377" width="291" height="102" rx="38" fill="none" stroke="#ffdf81" stroke-width="2"/><text x="105" y="440" font-size="53" fill="#ffdb7c">▣</text><text x="218" y="417" font-size="26" fill="#fff0ce">Reeds</text><text x="218" y="450" font-size="26" fill="#fff0ce">Bezocht</text><circle cx="313" cy="428" r="17" fill="#30070b" stroke="#f6c55f" stroke-width="3"/><path d="M308 418l11 10-11 10" fill="none" stroke="#fff0b0" stroke-width="4"/></g>
+ <g><rect x="375" y="365" width="315" height="126" rx="48" fill="#ffb52e" opacity=".22" filter="url(#shadow)"/><rect x="375" y="365" width="315" height="126" rx="48" fill="url(#red)" stroke="url(#gold)" stroke-width="8"/><rect x="387" y="377" width="291" height="102" rx="38" fill="none" stroke="#ffdf81" stroke-width="2"/><rect x="415" y="398" width="56" height="57" rx="7" fill="none" stroke="#ffdb7c" stroke-width="7"/><path d="M415 415H471M430 390V406M456 390V406" stroke="#ffdb7c" stroke-width="6"/><path d="M444 426l6 12 13 2-10 9 2 13-11-7-11 7 2-13-10-9 13-2z" fill="#ffdb7c"/><text x="560" y="417" font-size="25" fill="#fff0ce">Nog te</text><text x="560" y="450" font-size="25" fill="#fff0ce">Bezoeken</text><circle cx="658" cy="428" r="17" fill="#30070b" stroke="#f6c55f" stroke-width="3"/><path d="M653 418l11 10-11 10" fill="none" stroke="#fff0b0" stroke-width="4"/></g>
+ <g><rect x="30" y="505" width="315" height="126" rx="48" fill="#ffb52e" opacity=".22" filter="url(#shadow)"/><rect x="30" y="505" width="315" height="126" rx="48" fill="url(#red)" stroke="url(#gold)" stroke-width="8"/><rect x="42" y="517" width="291" height="102" rx="38" fill="none" stroke="#ffdf81" stroke-width="2"/><circle cx="105" cy="568" r="33" fill="none" stroke="#ffdb7c" stroke-width="8"/><path d="M105 548V588M85 568H125" stroke="#ffdb7c" stroke-width="8"/><text x="220" y="553" font-size="25" fill="#fff0ce">Nieuw</text><text x="220" y="585" font-size="25" fill="#fff0ce">Uitje toevoegen</text><circle cx="313" cy="568" r="17" fill="#30070b" stroke="#f6c55f" stroke-width="3"/><path d="M308 558l11 10-11 10" fill="none" stroke="#fff0b0" stroke-width="4"/></g>
+ <g><rect x="375" y="505" width="315" height="126" rx="48" fill="#ffb52e" opacity=".22" filter="url(#shadow)"/><rect x="375" y="505" width="315" height="126" rx="48" fill="url(#red)" stroke="url(#gold)" stroke-width="8"/><rect x="387" y="517" width="291" height="102" rx="38" fill="none" stroke="#ffdf81" stroke-width="2"/><path d="M446 540h30v14h-30zM454 528h14v38h-14zM430 554h62v14h-62zM446 576h30v14h-30z" fill="#ffdb7c"/><text x="566" y="579" font-size="30" fill="#fff0ce">Beheer</text><circle cx="658" cy="568" r="17" fill="#30070b" stroke="#f6c55f" stroke-width="3"/><path d="M653 558l11 10-11 10" fill="none" stroke="#fff0b0" stroke-width="4"/></g>
+</g>
+<!-- lower city and stage -->
+<rect x="80" y="650" width="560" height="430" fill="#080d22" opacity=".28"/>
+<path d="M80 820L80 730 120 730 120 690 148 690 148 755 175 755 175 710 207 710 207 780 230 780 230 680 258 680 258 750 285 750 285 720 315 720 315 785 345 785 345 705 376 705 376 775 404 775 404 710 435 710 435 780 464 780 464 685 492 685 492 770 525 770 525 710 553 710 553 800 590 800 590 735 640 735 640 850Z" fill="#101d36" stroke="#b37c35" stroke-width="2"/>
+<g fill="#f7bd4b" opacity=".8"><path d="M95 745h8v8h-8zm20-32h8v8h-8zm47 24h8v8h-8zm50-12h8v8h-8zm46-22h8v8h-8zm58 38h8v8h-8zm62-31h8v8h-8zm52 39h8v8h-8zm52-50h8v8h-8zm52 28h8v8h-8zm46-20h8v8h-8z"/></g>
+<!-- bridge -->
+<path d="M260 810Q360 755 470 810M275 810V875M455 810V875M270 875H470M286 810L260 875M444 810L470 875" fill="none" stroke="#d69a45" stroke-width="6"/>
+<path d="M80 890Q250 850 360 890T640 890" fill="none" stroke="#ffbb52" stroke-width="3" opacity=".6"/>
+<!-- popcorn and clapper -->
+<g transform="translate(540 690)"><path d="M0 55L120 55 108 175H14Z" fill="#f5eee1" stroke="#d99c4a" stroke-width="5"/><path d="M0 55L28 55 28 175H14ZM56 55H82V175H56ZM108 55H120L108 175H94Z" fill="#c51c25"/><g fill="#fff1c4"><ellipse cx="17" cy="38" rx="20" ry="25"/><ellipse cx="47" cy="24" rx="23" ry="27"/><ellipse cx="78" cy="33" rx="22" ry="26"/><ellipse cx="105" cy="27" rx="18" ry="23"/></g></g>
+<g transform="translate(90 925)"><rect x="0" y="0" width="150" height="76" rx="34" fill="#160d0a" stroke="url(#gold)" stroke-width="6"/><circle cx="45" cy="38" r="26" fill="#05050a" stroke="#d8a34c" stroke-width="7"/><circle cx="105" cy="38" r="26" fill="#05050a" stroke="#d8a34c" stroke-width="7"/></g>
+<g transform="translate(345 905) rotate(-5)"><rect x="0" y="0" width="225" height="115" rx="12" fill="#f5d276" stroke="#a36a25" stroke-width="8"/><rect x="12" y="12" width="201" height="91" rx="7" fill="none" stroke="#8c551b" stroke-width="2" stroke-dasharray="6 5"/><text x="112" y="43" text-anchor="middle" fill="#27170a" font-family="Georgia" font-size="19" font-weight="bold">THEATER • CONCERT</text><text x="112" y="69" text-anchor="middle" fill="#27170a" font-family="Georgia" font-size="19" font-weight="bold">MUSICAL • SHOW</text><text x="112" y="91" text-anchor="middle" fill="#27170a" font-family="Georgia" font-size="18" font-weight="bold">VOORSTELLING • UITJE</text></g>
+<!-- velvet foot -->
+<path d="M0 1030Q180 990 360 1030T720 1030V1080H0Z" fill="#3c0710" stroke="#d99b3f" stroke-width="5"/>
+<path d="M0 1050Q180 1010 360 1050T720 1050" fill="none" stroke="#e8b457" stroke-width="4"/>
+</svg>
