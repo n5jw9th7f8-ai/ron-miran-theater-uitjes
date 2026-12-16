@@ -24,7 +24,7 @@
 <script>
 const SUPABASE_URL='https://soyckonephphufjfavzy.supabase.co',SUPABASE_KEY='sb_publishable_Ej2W4FwBNv3ybX5QTzy98w_2wwR1riX';
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);let activities=[],editing=null,pendingView=null,currentSession=null;const $=id=>document.getElementById(id);function msg(id,s){$(id).textContent=s}
-Promise.all([0,1,2,3,4].map(i=>fetch('/assets/poster-'+i+'.b64').then(r=>{if(!r.ok)throw Error('poster');return r.text()}))).then(parts=>{$('home').style.backgroundImage='url("data:image/jpeg;base64,'+parts.join('').trim()+'")'}).catch(e=>console.error('Poster laden mislukt',e));
+function loadPoster(){ $('home').style.backgroundImage='url("/poster.svg?v=2")'; } loadPoster();
 function showView(id){document.querySelectorAll('.panel').forEach(x=>x.classList.add('hidden'));if(id){$(id).classList.remove('hidden');setTimeout(()=>$(id).scrollIntoView({behavior:'smooth',block:'start'}),30)}}
 function openView(id){if(!currentSession){pendingView=id;$('login').classList.remove('hidden');$('email').focus();return}if(id==='add')resetForm();showView(id);render()}
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>openView(b.dataset.view)));document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>showView(null));
